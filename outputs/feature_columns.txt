@@ -1,0 +1,11 @@
+holiday_flag
+month
+is_weekend
+semester_week
+is_exam_period
+weather_Cloudy
+weather_Rainy
+weather_Sunny
+meal_type_Breakfast
+meal_type_Dinner
+meal_type_Lunch

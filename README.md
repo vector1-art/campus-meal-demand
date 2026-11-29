@@ -1,0 +1,36 @@
+# Campus Meal Demand Prediction — Member 10
+
+## Run on Windows (Python 3.13)
+Extract the ZIP, open the MealForecast folder in VS Code, then run:
+
+```powershell
+py -3.13 -m pip install -r requirements.txt
+py -3.13 test_prediction.py
+py -3.13 -m streamlit run app.py
+```
+Open the local URL printed by Streamlit (usually http://localhost:8501). Stop with Ctrl+C.
+
+## Files and integration
+- app.py: Streamlit interface with five pages.
+- predict.py: builds the exact 11 training features in saved order and loads the trusted Member 8 model.
+- test_prediction.py: checks all 219 held-out predictions against Member 8's saved predictions.
+- data/: Member 2 simulated historical dataset.
+- outputs/: Member 8 model, feature list, predictions and validation results; original reproducible Member 9 metrics and plots.
+- requirements.txt: training dependency versions plus Streamlit.
+
+To use your locally trained model, replace the bundled best_model.joblib, feature_columns.txt and advanced_predictions.csv together with your own Member 8 outputs, then rerun the test. Only load trusted joblib files. If your model changes, regenerate Member 9 metrics and plots before updating the dashboard.
+
+## Method and limitations
+Date produces month, weekend, ISO week and assumed exam weeks 10–12. Weather and meal type are one-hot encoded; holiday is supplied manually. No lag features are used. Predictions are rounded and clipped at zero as in training. The dataset is simulated and covers 2025; the model may miss extreme demand and academic breaks. The performance page uses the original reproducible baseline comparison, not the later unverified alternative baseline files. Analytics and performance pages are optional extensions to the required predictor.
+
+## Verification
+Prediction integration test passed on all 219 records in the build environment. Python syntax checks passed. Streamlit is not installed in that environment, so the browser interface still needs local testing. Open each page, submit a prediction, and confirm the charts load before submission.
+
+## MealForecast redesign
+Warm minimalist theme, local SVG logo and favicon, generated cafeteria banner, responsive CSS, branded navigation and charts. Run from this folder so Streamlit reads `.streamlit/config.toml`. No new Python dependencies. Browser rendering still needs local verification. The model and evaluation assets are unchanged.
+
+## Academic disclaimer
+MealForecast is a student-developed school project for educational and demonstration purposes only. It is not an official university service. Data is simulated and predictions are not validated for real cafeteria operations. Academic notices appear throughout the interface.
+
+## Performance edition
+Page-specific loading, cached chart summaries and JPEG banner. Select one diagnostic chart at a time; source records are loaded into the UI only when requested. Browser speed has not been benchmarked.
