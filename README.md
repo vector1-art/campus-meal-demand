@@ -1,4 +1,4 @@
-# Campus Meal Demand Prediction — Member 10
+# Campus Meal Demand 
 
 ## Run on Windows (Python 3.13)
 Extract the ZIP, open the MealForecast folder in VS Code, then run:
