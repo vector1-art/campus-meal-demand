@@ -1,4 +1,5 @@
-# Campus Meal Demand 
+# Campus Meal Demand
+[![Live Demo](https://img.shields.io/badge/Live_Demo-MealForecast-C2673B?style=for-the-badge&logo=streamlit&logoColor=white)](https://mealforecast.streamlit.app)
 
 ## Run on Windows (Python 3.13)
 Extract the ZIP, open the MealForecast folder in VS Code, then run:
