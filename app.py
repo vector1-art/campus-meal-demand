@@ -4,7 +4,7 @@ import pandas as pd
 import streamlit as st
 from predict import ROOT, load_model, predict
 
-st.set_page_config(page_title='MealForecast', page_icon=str(ROOT/'assets/favicon.png'), layout='wide')
+st.set_page_config(page_title='Campus Meal Demand', page_icon=str(ROOT/'assets/favicon.png'), layout='wide')
 @st.cache_data
 def stylesheet():
     return (ROOT/'assets/styles.css').read_text()
@@ -29,7 +29,7 @@ def go(page):
 colors=['#D99B57','#A64E2B','#78604E']
 with st.sidebar:
     st.image(str(ROOT/'assets/logo.svg'), width=110)
-    st.title('MealForecast')
+    st.title('Campus Meal Demand')
     st.caption('Smarter forecasts. Better meal planning.')
     st.divider()
     page=st.radio('Navigation',['Overview','Predict demand','Demand analytics','Model performance','About'],key='nav')
@@ -54,8 +54,8 @@ def analytics_data(meals):
 if page=='Overview':
     count, categories, trend, totals = overview_data()
     advanced = evaluation().loc[lambda x: x.model=='advanced'].iloc[0]
-    heading('Overview','A warmer way to plan campus cafeteria meals.')
-    st.info('Academic prototype — MealForecast is a student-developed school project for educational and demonstration purposes. It is not an official university service.')
+    heading('Campus Meal Demand','Overview · A warmer way to plan campus cafeteria meals.')
+    st.info('Academic prototype — Campus Meal Demand is a student-developed school project for educational and demonstration purposes. It is not an official university service.')
     banner=banner_data()
     st.markdown(f'<div class="hero"><div class="hero-copy"><div class="eyebrow">Campus meal planning</div><h2>Predict. Plan. <span>Serve better.</span></h2><p>Explore demand patterns and forecast meals using machine learning.</p></div><img alt="Cafeteria meal" src="data:image/jpeg;base64,{banner}"></div>',unsafe_allow_html=True)
     a,b=st.columns(2)
@@ -124,10 +124,10 @@ elif page=='Model performance':
     st.image(str(ROOT/'outputs'/f'{name}.png'))
     st.warning('Results are based on simulated data and do not establish real-world reliability. High percentage errors and missed extremes limit practical reliability. MAPE excludes zero actual demand.')
 else:
-    heading('About MealForecast','Campus Meal Demand Prediction System')
+    heading('About Campus Meal Demand','Campus Meal Demand Prediction System')
     st.write('Built with Python, Pandas, NumPy, scikit-learn, Joblib and Streamlit. Random Forest and Gradient Boosting were tuned using chronological validation. The final 20% of dates was held out for testing.')
     st.write('Simulated 2025 dataset. Exam weeks 10–12 are assumed ISO calendar weeks. Lag inputs are excluded from the deployed model to allow arbitrary future dates.')
     st.subheader('Academic disclaimer')
-    st.write('MealForecast is a student-developed academic prototype created for a machine learning course. It is intended solely for educational, research and demonstration purposes. It is not an official university service or a production cafeteria management system. The dataset is simulated and predictions may be inaccurate. Do not rely on the forecasts for actual operational decisions without independent validation using real cafeteria data.')
+    st.write('Campus Meal Demand is a student-developed academic prototype created for a machine learning course. It is intended solely for educational, research and demonstration purposes. It is not an official university service or a production cafeteria management system. The dataset is simulated and predictions may be inaccurate. Do not rely on the forecasts for actual operational decisions without independent validation using real cafeteria data.')
     st.subheader('Future work'); st.write('Collect real cafeteria data, add academic-break and attendance features, and improve peak-demand forecasting.')
-st.markdown('<div class="foot">MealForecast · Campus Meal Demand Prediction System · Student project · Educational use only · Not an official university service</div>',unsafe_allow_html=True)
+st.markdown('<div class="foot">Campus Meal Demand · Student project · Educational use only · Not an official university service</div>',unsafe_allow_html=True)
