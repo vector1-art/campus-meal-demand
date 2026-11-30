@@ -1,6 +1,39 @@
-# Campus Meal Demand — Member 10
+# Campus Meal Demand
 
-## Run on Windows (Python 3.13)
+*Smarter forecasts. Better meal planning.*
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Campus_Meal_Demand-C2673B?style=for-the-badge&logo=streamlit&logoColor=white)](https://mealforecast.streamlit.app)
+
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-Machine_Learning-F7931E?logo=scikitlearn&logoColor=white) ![Academic project](https://img.shields.io/badge/Academic-Project-78716C)
+
+## Project overview
+
+Campus Meal Demand is an academic machine learning prototype for estimating cafeteria meal demand using historical simulated records, calendar information, weather and meal type. It demonstrates how forecasting could support meal planning and reduce shortages and waste.
+
+## Live application
+
+**[Launch Campus Meal Demand](https://mealforecast.streamlit.app)** — no local installation required.
+
+**Hosting notice:** The application is hosted on Streamlit Community Cloud and may sleep after inactivity. If prompted, click “Yes, get this app back up!” and wait for it to restart.
+
+## Dataset
+
+[View the dataset (CSV)](data/campus_meal_demand.csv). The simulated dataset contains 1,095 meal-session records covering 2025, with breakfast, lunch and dinner observations. It records meals served, not unique students.
+
+## Application features
+
+- Overview dashboard
+- Meal demand prediction
+- Historical demand analytics
+- Model performance and diagnostic charts
+- About page and academic limitations
+
+## Technologies
+
+Python, Pandas, NumPy, Scikit-learn, Joblib, Streamlit and CSS. The advanced modelling work compares Random Forest and Gradient Boosting; the dashboard uses the selected advanced model. Evaluation includes MAE, RMSE and MAPE.
+
+
+## Running locally (Windows, Python 3.13)
 Extract the ZIP, open the Campus_Meal_Demand folder in VS Code, then run:
 
 ```powershell
