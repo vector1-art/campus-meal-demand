@@ -1,15 +1,7 @@
-# Campus Meal Demand
-[![Live Demo](https://img.shields.io/badge/Live_Demo-MealForecast-C2673B?style=for-the-badge&logo=streamlit&logoColor=white)](https://mealforecast.streamlit.app)
+# Campus Meal Demand — Member 10
 
-## Live Application
-
-Access the hosted application here:
-
-[Launch MealForecast](https://mealforecast.streamlit.app)
-
-No local installation is required.
 ## Run on Windows (Python 3.13)
-Extract the ZIP, open the MealForecast folder in VS Code, then run:
+Extract the ZIP, open the Campus_Meal_Demand folder in VS Code, then run:
 
 ```powershell
 py -3.13 -m pip install -r requirements.txt
@@ -34,11 +26,11 @@ Date produces month, weekend, ISO week and assumed exam weeks 10–12. Weather a
 ## Verification
 Prediction integration test passed on all 219 records in the build environment. Python syntax checks passed. Streamlit is not installed in that environment, so the browser interface still needs local testing. Open each page, submit a prediction, and confirm the charts load before submission.
 
-## MealForecast redesign
+## Campus Meal Demand redesign
 Warm minimalist theme, local SVG logo and favicon, generated cafeteria banner, responsive CSS, branded navigation and charts. Run from this folder so Streamlit reads `.streamlit/config.toml`. No new Python dependencies. Browser rendering still needs local verification. The model and evaluation assets are unchanged.
 
 ## Academic disclaimer
-MealForecast is a student-developed school project for educational and demonstration purposes only. It is not an official university service. Data is simulated and predictions are not validated for real cafeteria operations. Academic notices appear throughout the interface.
+Campus Meal Demand is a student-developed school project for educational and demonstration purposes only. It is not an official university service. Data is simulated and predictions are not validated for real cafeteria operations. Academic notices appear throughout the interface.
 
 ## Performance edition
 Page-specific loading, cached chart summaries and JPEG banner. Select one diagnostic chart at a time; source records are loaded into the UI only when requested. Browser speed has not been benchmarked.
