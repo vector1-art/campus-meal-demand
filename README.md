@@ -4,9 +4,9 @@
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Campus_Meal_Demand-C2673B?style=for-the-badge&logo=streamlit&logoColor=white)](https://mealforecast.streamlit.app)
 
-https://campus-meal-demand.streamlit.app/
-![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-Machine_Learning-F7931E?logo=scikitlearn&logoColor=white) ![Academic project](https://img.shields.io/badge/Academic-Project-78716C)
 
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-Machine_Learning-F7931E?logo=scikitlearn&logoColor=white) ![Academic project](https://img.shields.io/badge/Academic-Project-78716C)
+https://campus-meal-demand.streamlit.app/
 ## Project overview
 
 Campus Meal Demand is an academic machine learning prototype for estimating cafeteria meal demand using historical simulated records, calendar information, weather and meal type. It demonstrates how forecasting could support meal planning and reduce shortages and waste.
